@@ -33,10 +33,11 @@ As ilustrações seguem o estilo de **fotografia de natureza realista**, ligado 
 📖 [Leia a história completa](historia/livro.md)
 
 ## 🛠️ Desafios: quando a IA erra
-O maior desafio foi fazer a IA desenhar **o que eu queria**, e não o que ela "achava":
+Um dos grandes desafios desse projeto foi conseguir fazer a IA desenhar o que queria, o que eu planejei para determinada cena, e não o que ela achava que a cena deveria conter.
+Abaixo estão algumas situações que ocorreram durante a elaboração do projeto:
 
 - **Todo mundo virou raposa:** na primeira versão, o esquilo, a coruja e o cervo saíram como raposas, porque a descrição detalhada da Lumi dominava o prompt. A solução foi tornar cada animal o protagonista da sua própria cena, mostrada "pelos olhos da Lumi".
-- **Duas espécies na mesma foto:** ao tentar colocar a raposa e o cervo juntos, o modelo criou **raposas com pintinhas de cervo**. 🦊🦌
+- **Duas espécies na mesma foto:** ao tentar colocar a raposa e o cervo juntos, o modelo criou **raposas com pintinhas de cervo**.
 - **Detalhes que somem:** a mamãe Raposa e a borboleta azul apareciam pequenas ou nem apareciam. Resolvi ajustando o peso dessas partes no prompt, por exemplo com `(texto:1.25)`. Mas com peso demais, a borboleta "engoliu" a cena e a Lumi sumiu!
 - **Vaga-lumes:** com peso alto, o brilho deixou o pelo da Lumi com aspecto de purpurina; com outra descrição, as luzes sumiram. A solução foi uma **pós-edição em Python**, que adicionou cerca de 220 vaga-lumes à melhor imagem ([script](scripts/vagalumes_overlay.py)).
 
@@ -44,3 +45,10 @@ Todos os prompts, antes e depois de cada correção, estão em [prompts/prompts.
 
 ## 💭 Reflexão
 As imagens ficaram tão realistas que parecem fotos de natureza de verdade. Ou seja, são bem **"natty"**! Mas o processo mostrou que a IA não faz tudo sozinha: foi preciso revisar cada imagem com olhar crítico, entender por que ela errava e reescrever os prompts várias vezes. A IA generativa é uma ferramenta poderosa, e quem dá direção, critério e criatividade ao resultado continua sendo a pessoa por trás dela.
+
+
+**O que é o peso no Prompt**
+Ao escrever um prompt, a inteligência artificial não confere a mesma atenção a todas as palavras,. então o peso é uma forma de dizer para a IA "prestar mais atenção em determinada parte".
+Nas ferramentas utilizadas - eu venho utilizando o Stable Diffusion via Fooocus em alguns projetos - isso precisa ser feito com parênteses e um número, onde o número vai conferir o peso para determinado trecho.
+
+Exemplo:
