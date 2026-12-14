@@ -8,18 +8,39 @@ As ilustrações seguem o estilo de **fotografia de natureza realista**, ligado 
 ## 🤖 Tecnologias Utilizadas
 - **Claude (Anthropic):** criação da história, divisão em páginas e escrita dos prompts de imagem
 - **Stable Diffusion XL**, pelo **Fooocus** rodando localmente, com o modelo **Juggernaut XL v8**: geração das ilustrações
-- **Python:** script para gerar todas as cenas automaticamente
+- **Python:** script para gerar todas as cenas automaticamente e pós-edição da página 8 (vaga-lumes)
 - **Git e GitHub:** versionamento e publicação
 
 ## 🧐 Processo de Criação
 1. **História:** com o Claude, defini a personagem, a lição e um roteiro de 10 páginas mais a capa ([texto completo](historia/livro.md)).
 2. **Consistência:** escrevi uma descrição fixa da Lumi e da Mamãe Raposa, repetida em todos os prompts, para que as personagens saíssem parecidas em todas as páginas.
 3. **Geração:** cada cena foi gerada várias vezes no Stable Diffusion, e eu escolhi a melhor versão de cada uma.
-4. **Prompts:** todos os prompts usados estão em [prompts/prompts.md](prompts/prompts.md).
+4. **Revisão e correções:** revisei cada imagem e reescrevi os prompts que não funcionaram (veja abaixo).
+5. **Prompts:** todos os prompts usados, inclusive os que deram errado, estão em [prompts/prompts.md](prompts/prompts.md).
 
 ## 🚀 Resultados
-<!-- As imagens serão adicionadas aqui -->
-*(Em produção: as ilustrações serão adicionadas em breve.)*
+
+<p align="center"><img src="imagens/00_capa.jpg" width="600" alt="Capa: Lumi sentada na floresta ao entardecer"></p>
+
+| | |
+|---|---|
+| ![Página 1](imagens/01_toca.jpg)<br>**1.** No pé de um carvalho bem velhinho, morava Lumi com a mamãe Raposa. | ![Página 2](imagens/02_borboleta.jpg)<br>**2.** Uma borboleta azul passou voando bem pertinho do nariz de Lumi. |
+| ![Página 3](imagens/03_perdida.jpg)<br>**3.** Lumi olhou para um lado, olhou para o outro. Ela estava perdida. | ![Página 4](imagens/04_triste.jpg)<br>**4.** Lumi sentou no chão da floresta e sentiu vontade de chorar. |
+| ![Página 5](imagens/05_esquilo.jpg)<br>**5.** Tico, o esquilo: "Siga em direção ao sol!" | ![Página 6](imagens/06_coruja.jpg)<br>**6.** Dona Coruja: "Siga o riacho, pequena." |
+| ![Página 7](imagens/07_riacho.jpg)<br>**7.** Bento, o cervo gentil, caminhou ao lado dela. | ![Página 8](imagens/08_vagalumes.jpg)<br>**8.** Centenas de vaga-lumes iluminaram o caminho. |
+| ![Página 9](imagens/09_reencontro.jpg)<br>**9.** Lá estava o carvalho velho, e a mamãe Raposa! | ![Página 10](imagens/10_dormindo.jpg)<br>**10.** "Quando a gente se perde, não tem vergonha nenhuma em pedir ajuda." |
+
+📖 [Leia a história completa](historia/livro.md)
+
+## 🛠️ Desafios: quando a IA erra
+O maior desafio foi fazer a IA desenhar **o que eu queria**, e não o que ela "achava":
+
+- **Todo mundo virou raposa:** na primeira versão, o esquilo, a coruja e o cervo saíram como raposas, porque a descrição detalhada da Lumi dominava o prompt. A solução foi tornar cada animal o protagonista da sua própria cena, mostrada "pelos olhos da Lumi".
+- **Duas espécies na mesma foto:** ao tentar colocar a raposa e o cervo juntos, o modelo criou **raposas com pintinhas de cervo**. 🦊🦌
+- **Detalhes que somem:** a mamãe Raposa e a borboleta azul apareciam pequenas ou nem apareciam. Resolvi ajustando o peso dessas partes no prompt, por exemplo com `(texto:1.25)`. Mas com peso demais, a borboleta "engoliu" a cena e a Lumi sumiu!
+- **Vaga-lumes:** com peso alto, o brilho deixou o pelo da Lumi com aspecto de purpurina; com outra descrição, as luzes sumiram. A solução foi uma **pós-edição em Python**, que adicionou cerca de 220 vaga-lumes à melhor imagem ([script](scripts/vagalumes_overlay.py)).
+
+Todos os prompts, antes e depois de cada correção, estão em [prompts/prompts.md](prompts/prompts.md).
 
 ## 💭 Reflexão
-<!-- Escreva aqui como foi o desafio de criar algo "natty" com IA -->
+As imagens ficaram tão realistas que parecem fotos de natureza de verdade. Ou seja, são bem **"natty"**! Mas o processo mostrou que a IA não faz tudo sozinha: foi preciso revisar cada imagem com olhar crítico, entender por que ela errava e reescrever os prompts várias vezes. A IA generativa é uma ferramenta poderosa, e quem dá direção, critério e criatividade ao resultado continua sendo a pessoa por trás dela.
