@@ -47,8 +47,14 @@ Todos os prompts, antes e depois de cada correção, estão em [prompts/prompts.
 As imagens ficaram tão realistas que parecem fotos de natureza de verdade. Ou seja, são bem **"natty"**! Mas o processo mostrou que a IA não faz tudo sozinha: foi preciso revisar cada imagem com olhar crítico, entender por que ela errava e reescrever os prompts várias vezes. A IA generativa é uma ferramenta poderosa, e quem dá direção, critério e criatividade ao resultado continua sendo a pessoa por trás dela.
 
 
-**O que é o peso no Prompt**
-Ao escrever um prompt, a inteligência artificial não confere a mesma atenção a todas as palavras,. então o peso é uma forma de dizer para a IA "prestar mais atenção em determinada parte".
-Nas ferramentas utilizadas - eu venho utilizando o Stable Diffusion via Fooocus em alguns projetos - isso precisa ser feito com parênteses e um número, onde o número vai conferir o peso para determinado trecho.
+## ⚖️ O que é o peso no Prompt
+Ao escrever um prompt, a inteligência artificial não confere a mesma atenção a todas as palavras, então o peso é uma forma de dizer para a IA "prestar mais atenção em determinada parte".
+Nas ferramentas utilizadas - no Fooocus (a ferramenta que uso para rodar o Stable Diffusion nos meus projetos) - isso precisa ser feito com **parênteses e um número**, onde o número vai conferir o peso para determinado trecho.
 
-Exemplo:
+Exemplo da borboleta da página 2:
+
+|Tentativa     |Peso          |Resultado    |
+|--------------|--------------|-------------|
+|Primeira      |1.0           |Borboleta minúscula |
+|Segunda       |1.5           |Borboleta "tomou" a cena a raposa sumiu |
+|Terceira      |1.25          |Equilíbrio entre personagens |
