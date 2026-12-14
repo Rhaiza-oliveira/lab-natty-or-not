@@ -19,11 +19,7 @@ As ilustrações seguem o estilo de **fotografia de natureza realista**, ligado 
 
 ## 🚀 Resultados
 <!-- As imagens serão adicionadas aqui -->
-| Capa | |
-|---|---|
-| ![Capa](imagens/capa.png) | |
-
-*(Em produção)*
+*(Em produção: as ilustrações serão adicionadas em breve.)*
 
 ## 💭 Reflexão
 <!-- Escreva aqui como foi o desafio de criar algo "natty" com IA -->
