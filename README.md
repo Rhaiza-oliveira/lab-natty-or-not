@@ -39,6 +39,7 @@ Abaixo estão algumas situações que ocorreram durante a elaboração do projet
 - **Todo mundo virou raposa:** na primeira versão, o esquilo, a coruja e o cervo saíram como raposas, porque a descrição detalhada da Lumi dominava o prompt. A solução foi tornar cada animal o protagonista da sua própria cena, mostrada "pelos olhos da Lumi".
 - **Duas espécies na mesma foto:** ao tentar colocar a raposa e o cervo juntos, o modelo criou **raposas com pintinhas de cervo**.
 - **Detalhes que somem:** a mamãe Raposa e a borboleta azul apareciam pequenas ou nem apareciam. Resolvi ajustando o peso dessas partes no prompt, por exemplo com `(texto:1.25)`. Mas com peso demais, a borboleta "engoliu" a cena e a Lumi sumiu!
+- **Raposa com cara de gato:** revisando o livro, percebi que a Lumi da página 2 parecia um gatinho. Refiz a cena descrevendo o que torna uma raposa única (focinho comprido, orelhas pretas atrás, patas escuras) e coloquei `kitten, cat face` no prompt negativo.
 - **Vaga-lumes:** com peso alto, o brilho deixou o pelo da Lumi com aspecto de purpurina; com outra descrição, as luzes sumiram. A solução foi uma **pós-edição em Python**, que adicionou cerca de 220 vaga-lumes à melhor imagem ([script](scripts/vagalumes_overlay.py)).
 
 Todos os prompts, antes e depois de cada correção, estão em [prompts/prompts.md](prompts/prompts.md).

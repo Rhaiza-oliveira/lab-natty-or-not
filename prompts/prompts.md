@@ -25,7 +25,7 @@ Em seguida, pedi ao Claude para transformar cada cena em um prompt em inglês pa
 |---|---|---|
 | Capa | `{Lumi} sitting in a magical forest clearing at golden hour, looking at the viewer, sun rays through tall trees, ferns and moss, empty space at the top` | |
 | 1 | `(two foxes, a big adult mother red fox lying down and her tiny fox kit beside her:1.5), {Lumi} snuggled next to {Mamãe}, resting together at the entrance of a den among the thick mossy roots of a huge ancient oak tree, morning light` | `single fox, one fox, three foxes` |
-| 2 | `{Lumi} leaping playfully through a green forest, chasing (a bright blue butterfly flying just above its nose:1.25), the fox kit looking up at the butterfly, both clearly visible, morning sunlight, motion` | `butterfly on fox, blue fox, blue fur, flowers close-up, macro, no fox` |
+| 2 | `(a young red fox cub with a long pointed snout, narrow muzzle, black-backed pointed ears and black legs:1.3), bright orange fur, white chest, white tip on a bushy tail, side view, leaping playfully through a green forest, chasing (a bright blue butterfly flying just in front of its snout:1.25), the fox looking up at the butterfly, both clearly visible, morning sunlight, motion` | `butterfly on fox, blue fox, blue fur, flowers close-up, macro, no fox, kitten, cat face, short snout, round face, flat face` |
 | 3 | `{Lumi} standing alone among tall dark trees in a deep forest, looking around confused, misty, small and lost, wide shot` | |
 | 4 | `{Lumi} sitting sadly on the forest floor among fallen leaves, ears down, sad eyes, soft light from above` | |
 | 5 | `(a cute red squirrel:1.5) sitting on a low tree branch, (squirrel with tufted ears, small rodent body, long fluffy curved tail, tiny paws holding an acorn:1.3), looking down curiously at the camera, low angle view from the ground, sunny forest` | `fox, fox kit, canine, cat, dog` |
@@ -74,6 +74,13 @@ Gerei de 3 a 4 versões de cada cena e revisei todas. Vários prompts precisaram
 **Correção final:** a Lumi voltou a ser a protagonista, e a borboleta entrou com **peso moderado (`:1.25`)** e uma posição bem definida: `chasing (a bright blue butterfly flying just above its nose:1.25), the fox kit looking up at the butterfly, both clearly visible`. No negativo, `blue fox, blue fur, butterfly on fox, macro, no fox` evita a mistura e o "close de borboleta".
 
 > 💡 **Aprendizado:** o peso funciona como um volume. Se for baixo demais, o detalhe some; se for alto demais, ele "engole" o resto da cena.
+
+### 🐱 Raposa com cara de gato (página 2, revisão)
+**Problema:** olhando de novo a imagem escolhida, a Lumi parecia um **gatinho**: cara redonda, focinho curto e olhos enormes. Palavras como `tiny cute kit` e `big eyes` puxam o modelo para filhotes de gato. Revisei as 11 versões já geradas: nas que a raposa estava fiel, a borboleta era minúscula, e nas que a borboleta aparecia bem, a raposa tinha cara de gato.
+
+**Correção:** em vez da descrição padrão da Lumi, descrevi a **anatomia que diferencia uma raposa de um gato**, com peso: `(a young red fox cub with a long pointed snout, narrow muzzle, black-backed pointed ears and black legs:1.3)`. Pedi também `side view` (de perfil, o focinho aparece melhor) e coloquei `kitten, cat face, short snout, round face, flat face` no negativo.
+
+> 💡 **Aprendizado:** "fofo" e "olhos grandes" fazem o modelo aproximar qualquer filhote de um gatinho. Para manter o animal fiel, é preciso descrever as partes do corpo que o tornam único.
 
 ### ✨ Poucos vaga-lumes (página 8)
 **Prompt original:** `{Lumi} walking on a forest path at night illuminated by hundreds of glowing fireflies, magical bokeh lights, dark blue night`
