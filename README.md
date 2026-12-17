@@ -59,3 +59,10 @@ Exemplo da borboleta da página 2:
 |Primeira      |1.0           |Borboleta minúscula |
 |Segunda       |1.5           |Borboleta "tomou" a cena a raposa sumiu |
 |Terceira      |1.25          |Equilíbrio entre personagens |
+
+
+## Continuação
+
+📖 Esta história virou um livro interativo:
+- [Ler o livro](https://rhaiza-oliveira.github.io/lumi-livro-interativo/)
+- [Ver o código](https://github.com/Rhaiza-oliveira/lumi-livro-interativo)
